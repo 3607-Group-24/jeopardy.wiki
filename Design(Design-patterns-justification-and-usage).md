@@ -45,7 +45,7 @@ The strategy design pattern allows the game to load data from any file format wi
 
 
 
-THE OBSERVER DESIGN PATTERN (DAVID WILLIAMS)
+THE OBSERVER DESIGN PATTERN (Sheran Maithland)
 We used the Observer pattern to keep the game’s data and displays synchronized. By treating the Game or Score Board as the subject and components like the scoreboard or UI as observers, any change in scores, question availability, or player turns automatically triggers updates, ensuring all players and displays reflect the current game state without tightly coupling the logic to the output.
 
  
