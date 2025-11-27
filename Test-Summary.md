@@ -27,6 +27,8 @@ This “integration-style” test ensures:
 
 This is the closest thing to testing the real game without user interaction.
 
+
+
 ---------------------------------------------------------------------------------
 
 **#2. Loader Strategy Tests — LoadersTest**
@@ -117,5 +119,18 @@ No NullPointerExceptions, no missing resources, no state machine errors.
 The architecture is now stable
 
 The Strategy Pattern, State Pattern, and Observer Pattern all function correctly in real conditions.
+
+
+
+
+
+![Test](https://github.com/user-attachments/assets/052aefcd-62db-45fd-900c-321353e657b7)
+
+
+
+
+
+
+
 
 
