@@ -1,0 +1,16 @@
+Introduction (Team, Project Scope)
+
+Members: 
+1.	David Chiemeke - 816041813
+2.	David Williams - 816037651
+3.	Sheran Maithland – 816042761
+
+
+Our team is building a console-based, multiplayer Jeopardy game in Java, implementing multiple design patterns such as Strategy, Command, Observer and State. The project includes core features such as a player turn management system, question selection, answer validation, scoring, and game flow control. We apply the Command pattern to encapsulate user actions like selecting questions, answering, and ending the game; the State pattern to manage transitions between game states such as GameOnState, GameOffState, and PlayingState; the Observer pattern to update UI or score displays when game data changes; and the Strategy pattern to support flexible answer-evaluation rules. The system includes models for Players, Questions, Categories, and the Board, all coordinated by a central Game class that handles logic, player turns, and rule enforcement. Overall, the scope involves delivering a fully functional, object-oriented Jeopardy game that demonstrates clean architecture, design-pattern usage, and the SOLID principles.
+
+
+
+
+
+
+
